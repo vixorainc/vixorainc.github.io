@@ -43,3 +43,18 @@ Before trader declaration, check the current official Play Console requirements 
 - User-visible site changes can publish automatically via GitHub Pages. Never silently change legal claims, website contact information, public branding or advertising statements.
 - For significant site features/fixes use dated, site-specific `docs/changes/` notes as appropriate; reusable change-note instructions live only in private standards.
 - PRs optional; no PR template files.
+
+## Canonical documentation (2026-12-02)
+
+This file remains the site-specific scope and public legal checklist. The universal project record is now:
+- PROJECT_CONTEXT.md
+- ARCHITECTURE.md
+- DECISIONS.md
+- CURRENT_STATUS.md
+- NEXT_TASKS.md
+- docs/operations/PUBLICATION_AND_LEGAL.md
+- docs/quality/SITE_QA.md
+
+The local AGENTS.md is only an optional compatibility pointer. Shared, AI-agent-independent standards are in private vixorainc/vixora-standards/DOCUMENTATION_STANDARD.md and WORKING_GUIDE.md. Do not add a website build-time dependency on that private repository.
+
+The current repository audit noted a possible malformed About-section opening tag in index.html. Validate with an HTML parser and correct only in a separately approved website code change. Product status labels, public URLs, legal claims and app-ads.txt authorization still require external verification.
