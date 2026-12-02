@@ -1,12 +1,22 @@
 # Vixora — public website
 
 Public GitHub Pages site: https://vixorainc.github.io/
-Repository: `vixorainc/vixorainc.github.io`
+Repository: vixorainc/vixorainc.github.io
 
-This repository contains the Vixora public homepage, product pages, privacy policies, Terms of Use, support/contact page and app-ads.txt. It is **not** the location for private operational policy, app source, signing material, account documents or credentials.
+This public repository contains the Vixora homepage, five product landing pages, company and product Privacy/Terms pages, support/contact page, Tale Relay account-deletion route and app-ads.txt. It is not a location for private operating policy, app source, signing material, account documents or credentials.
 
-- [SITE.md](SITE.md): website-specific scope, product/legal page inventory and validation requirements.
-- [AGENTS.md](AGENTS.md): local website agent instructions and links to private, shared [vixora-standards](https://github.com/vixorainc/vixora-standards) (accessible only to authorized collaborators).
-- App-specific legal documents are under `quick-light/`, `color-haven/`, `remora/`, `tiny-sway/` and `tale-relay/`. Actual Terms/Privacy updates require current feature/SDK verification, legal review where needed and explicit approval.
+## Start here
+- PROJECT_CONTEXT.md — purpose, scope and public/private boundary.
+- ARCHITECTURE.md — static site structure and routes.
+- DECISIONS.md — durable website/legal/publication rules.
+- CURRENT_STATUS.md — verified repository observations and risks.
+- NEXT_TASKS.md — remaining audit/validation work.
+- SITE.md — site-specific page inventory and publication constraints.
+- SECURITY.md — vulnerability reporting and public repository baseline.
+- docs/operations/PUBLICATION_AND_LEGAL.md — public legal pages, trader readiness and app-ads.txt.
+- docs/quality/SITE_QA.md — HTML, link, accessibility and deployment checks.
 
-Website content changes are coordinated separately from app development. Do not add generic PR templates, duplicate central policy files or a build-time dependency on the private standards repository.
+## Product pages
+Pocket Ray, Huenara, RemoNook Smart, Tiny Sway and Tale Relay. Each product has its own Privacy/Terms pages. Tale Relay also has delete-account.html.
+
+Legal page changes require current app/SDK verification and explicit approval. A GitHub file does not prove public URL availability, Play Console compliance, trader verification or publisher authorization.
