@@ -1,8 +1,7 @@
-# Vixora public website — agent instructions
+# Optional compatibility entry point
 
-1. Read local [SITE.md](SITE.md) and relevant HTML/CSS/assets before any edit. Read private [Vixora AGENTS.md](https://github.com/vixorainc/vixora-standards/blob/main/AGENTS.md), [COMPANY.md](https://github.com/vixorainc/vixora-standards/blob/main/COMPANY.md), and [PROJECT.md](https://github.com/vixorainc/vixora-standards/blob/main/PROJECT.md) **only if the authorized GitHub connection has access**. Links do not automatically load private files.
-2. This is a **public GitHub Pages repository**. No passwords, API keys, OAuth/PAT tokens, signing keys, identity documents, personal/private trader contact details, private company status reports or app source code. Website changes belong to a separate website workflow.
-3. Preserve existing filenames, URL routes, public links, Vixora branding and app product names. Coordinate changes to app-store/support/Terms/Privacy pages; verify published behaviours, advertising SDKs and consumer rights. A drafted page or GitHub file is not proof of public HTTP availability.
-4. Do not invent legal names, business registration, trader status, verified address/phone, Play Console completion, consent approvals or release statuses. Ask for explicit approval before publishing personal/legal contact details or changing Terms content.
-5. Keep changes narrow and tested (links, semantics/accessibility, mobile layout). Avoid needless frameworks, plugins, dependencies, PR templates or publication actions. GitHub Pages may deploy on a normal main push; require approved scope before changing public site content.
-6. Real app code, tests, feature notes and release notes stay in the corresponding private app repository. General cross-app templates live only in private `vixora-standards`. This repo maintains site-specific context, not duplicate cross-app manuals.
+This file exists only for tools that automatically look for AGENTS.md. It is not authoritative and contains no unique requirements.
+
+Read README.md, SITE.md, SECURITY.md, the five canonical root project documents and the relevant publication/QA documentation. Apply the same rules regardless of which AI tool or developer is working on the repository.
+
+This is a public static website repository. Keep private company/app operations, source code, credentials, signing material and unapproved personal/legal information out of commits. Do not change public legal/contact/trader/advertising claims without explicit approval.
