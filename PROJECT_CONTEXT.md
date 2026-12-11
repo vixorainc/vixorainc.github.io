@@ -19,7 +19,7 @@ This repository contains the public Vixora website and product/legal information
 - app-ads.txt publisher authorization declarations.
 
 ## Public/private boundary
-Never commit app source, private operating manuals, signing material, credentials, API tokens, account data, personal identity documents, residential addresses or unapproved legal/trader contact information. Shared engineering and company policy remain in the private vixora-standards repository.
+Never commit app source, private operating manuals, signing material, credentials, API tokens, account data, personal identity documents, residential addresses or unapproved legal/trader contact information. Shared engineering and company policy remain in the private `vixora` repository.
 
 ## Sources of truth
 Website route and markup: HTML/CSS/assets in this repository. Product functionality and SDK claims: current private app source and each app's canonical docs. Public legal wording: the approved page in this repository plus current app behavior and explicit owner/legal approval. A GitHub file is not proof that the public URL is deployed or accessible.
