@@ -6,7 +6,7 @@
 - Public site: https://vixorainc.github.io/
 - Public repository: `vixorainc/vixorainc.github.io`.
 - Technology: static GitHub Pages HTML/CSS and static assets, published from the configured default branch.
-- Shared company/engineering policy: private [vixora](https://github.com/vixorainc/vixora), with [COMPANY.md](https://github.com/vixorainc/vixora/blob/main/COMPANY.md), [PROJECT.md](https://github.com/vixorainc/vixora/blob/main/PROJECT.md) and [AGENTS.md](https://github.com/vixorainc/vixora/blob/main/AGENTS.md).
+- Shared company/engineering policy: private [vixora](https://github.com/vixorainc/vixora), with [COMPANY.md](https://github.com/vixorainc/vixora/blob/main/projects/app-center/coding-standards/COMPANY.md), [PROJECT.md](https://github.com/vixorainc/vixora/blob/main/projects/app-center/coding-standards/PROJECT.md) and [AGENTS.md](https://github.com/vixorainc/vixora/blob/main/projects/app-center/coding-standards/AGENTS.md).
 - Website changes belong in a separate, approved website workflow. Do not modify app repos, Play settings, signing or monetization from this website repository.
 - Keep personal legal identities, residential addresses, private trader documents, API tokens and credentials out of commits unless particular public disclosures are explicitly approved and legally verified.
 
@@ -55,6 +55,6 @@ This file remains the site-specific scope and public legal checklist. The univer
 - docs/operations/PUBLICATION_AND_LEGAL.md
 - docs/quality/SITE_QA.md
 
-The local AGENTS.md is only an optional compatibility pointer. Shared, AI-agent-independent standards are in private vixorainc/vixora/DOCUMENTATION_STANDARD.md and WORKING_GUIDE.md. Do not add a website build-time dependency on that private repository.
+The local AGENTS.md is only an optional compatibility pointer. Shared, AI-agent-independent standards are in private vixorainc/vixora/projects/app-center/coding-standards/DOCUMENTATION_STANDARD.md and WORKING_GUIDE.md. Do not add a website build-time dependency on that private repository.
 
 The current repository audit noted a possible malformed About-section opening tag in index.html. Validate with an HTML parser and correct only in a separately approved website code change. Product status labels, public URLs, legal claims and app-ads.txt authorization still require external verification.
