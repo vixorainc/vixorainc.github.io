@@ -2,7 +2,7 @@
 
 ## Portfolio labels (2026-12-24)
 - All five apps are marked Published, with Google Play links. Each public listing returned HTTP 200 on 2026-12-24.
-- Ads (2026-12-24): Pocket Ray and RemoNook Smart are live with ads; Huenara 2.1.0 with ads is submitted to Play and its pages describe them. Tiny Sway 1.2.0 with ads is submitted to Play and its pages describe them (updated 2026-12-24). Tale Relay has no ads.
+- Ads (2026-12-24): Pocket Ray and RemoNook Smart are live with ads; Huenara 2.1.0 with ads is submitted to Play and its pages describe them. Tiny Sway 1.2.0 with ads is submitted to Play and its pages describe them (updated 2026-12-24). Tale Relay pages describe ads and an 18+ audience (updated 2026-12-24); the app version with ads is not released.
 
 ## Repository
 - Main branch, static HTML/CSS and assets.
