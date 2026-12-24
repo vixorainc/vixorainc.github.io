@@ -1,4 +1,8 @@
-# Vixora website — current status (2026-12-02)
+# Vixora website — current status (2026-12-24)
+
+## Portfolio labels (2026-12-24)
+- All five apps are marked Published, with Google Play links. Each public listing returned HTTP 200 on 2026-12-24.
+- To check: the Play listings for Huenara and Tiny Sway show "Contains ads", and their Privacy/Terms pages still say ads are not confirmed active. Reconcile the app builds, Play declarations and legal wording.
 
 ## Repository
 - Main branch, static HTML/CSS and assets.
@@ -9,8 +13,6 @@
 - No build workflow or automated site test was found in the inspected repository inventory.
 
 ## Observed content risks
-- Homepage portfolio labels currently state Pocket Ray Published, Huenara Closed test complete, and RemoNook/Tiny Sway/Tale Relay In development. These are public claims and have not been reconciled against live Play Console state in this audit.
-- Homepage HTML contains a possible malformed section opening near the About section (the id attribute appears not to be closed before the child div). Validate with an HTML parser before making a code fix.
 - Product landing pages and legal pages exist in Git, but public HTTP availability and GitHub Pages deployment state were not independently verified.
 - app-ads.txt publisher/network entries were inspected as present; current publisher account authorization and network eligibility were not verified.
 - Legal claims were not edited as part of this documentation migration.
