@@ -2,7 +2,7 @@
 
 ## Portfolio labels (2026-12-24)
 - All five apps are marked Published, with Google Play links. Each public listing returned HTTP 200 on 2026-12-24.
-- To check: the Play listings for Huenara and Tiny Sway show "Contains ads", and their Privacy/Terms pages still say ads are not confirmed active. Reconcile the app builds, Play declarations and legal wording.
+- Owner (2026-12-24): only Pocket Ray and RemoNook Smart have ads. Huenara and Tiny Sway listings show "Contains ads"; review that setting in Play Console.
 
 ## Repository
 - Main branch, static HTML/CSS and assets.
